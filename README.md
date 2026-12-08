@@ -12,11 +12,27 @@ To use the Data Encryption Standard (DES) algorithm for a practical application,
 4. DES applies initial and final permutations along with 16 rounds of substitution and permutation transformations to produce ciphertext.
 
 ## Program:
-
-
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+int main() {
+int n, i;
+srand(time(0));
+printf("Enter number of random numbers: ");
+scanf("%d", &n);
+for (i = 0; i < n; i++)
+ printf("%d ", rand());
+return 0;
+}
+```
 
 
 ## Output:
+<img width="866" height="333" alt="Screenshot 2026-12-08 205811" src="https://github.com/user-attachments/assets/c38798f3-7a17-4485-b7c8-3b77f23fa43a" />
+
+
+
 
 
 ## Result:
